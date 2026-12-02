@@ -1,0 +1,40 @@
+name: Profile activity
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 4 * * *"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/profile-activity.yml"
+      - "scripts/render_activity.py"
+      - "assets/github-activity.svg"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'emirhannavdar/emirhannavdar' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Render activity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/render_activity.py
+      - name: Publish only changed artwork
+        run: |
+          git add -- assets/github-activity.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh profile activity"
+          git push origin HEAD:main

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="920" height="350" role="img" aria-labelledby="title description">
+  <title id="title">Emirhan Navdar | Backend Developer</title>
+  <desc id="description">A graphite banner with an animated ice-blue signal crossing an abstract array.</desc>
+  <defs>
+    <linearGradient id="background" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#151e29"/>
+      <stop offset=".58" stop-color="#0c1118"/>
+      <stop offset="1" stop-color="#07090d"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#91d9ff" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#91d9ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="array" width="35" height="23" patternUnits="userSpaceOnUse" patternTransform="matrix(1 .27 -1 .27 0 0)">
+      <rect x="2" y="2" width="31" height="19" rx="1" fill="#12202d" stroke="#76bddf" stroke-opacity=".32"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="#000"/><stop offset=".42" stop-color="#000"/><stop offset=".76" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="fade-array"><rect width="920" height="350" fill="url(#fade)"/></mask>
+    <clipPath id="frame"><rect x="1" y="1" width="918" height="348" rx="24"/></clipPath>
+    <linearGradient id="trace">
+      <stop stop-color="#8bd8ff" stop-opacity="0"/><stop offset=".5" stop-color="#8bd8ff"/><stop offset="1" stop-color="#eefaff"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .trace { animation: scan 6s cubic-bezier(.44,.1,.45,1) infinite; }
+    @keyframes scan {
+      0%, 14% { transform: translate(-98px, 45px); opacity: 0; }
+      32%, 67% { opacity: 1; }
+      89%, 100% { transform: translate(330px, -151px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) { .trace { animation: none; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="920" height="350" fill="url(#background)"/>
+    <ellipse cx="751" cy="180" rx="214" ry="156" fill="url(#light)"/>
+    <g mask="url(#fade-array)">
+      <path d="M398 284L748 83l220 75-354 180Z" fill="url(#array)"/>
+      <path d="M486 279l350-171m-299 189 350-171m-298 191 350-179" fill="none" stroke="#79c6ef" stroke-opacity=".2"/>
+      <g class="trace">
+        <path d="M517 273l87-40" fill="none" stroke="url(#trace)" stroke-width="2.6"/>
+        <circle cx="604" cy="233" r="8" fill="#a7dfff" fill-opacity=".2"/>
+        <circle cx="604" cy="233" r="3.4" fill="#eefaff"/>
+      </g>
+    </g>
+    <path d="M47 61h29" stroke="#a4ddff" stroke-width="3" stroke-linecap="round"/>
+    <g font-family="system-ui,Segoe UI,sans-serif">
+      <text x="47" y="111" fill="#a4ddff" font-size="25" font-weight="650" letter-spacing="4">BACKEND DEVELOPER</text>
+      <text x="42" y="192" fill="#f7faff" font-size="75" font-weight="750" letter-spacing="-3">Emirhan</text>
+      <text x="42" y="268" fill="#f7faff" font-size="75" font-weight="750" letter-spacing="-3">Navdar</text>
+      <text x="49" y="315" fill="#adbccd" font-size="23">APIs / Industrial data / Energy simulation</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="918" height="348" rx="24" fill="none" stroke="#415164"/>
+</svg>
