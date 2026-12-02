@@ -1,29 +1,26 @@
-# Hi, I'm Emirhan Navdar 👋
+<img src="./assets/profile-banner.svg" width="100%" alt="Emirhan Navdar - Backend Developer">
 
-### Software Developer | AI • Backend • Automation • Industrial Software
+I build Python APIs and backend systems for energy simulation, industrial data, and automation.
 
-## About Me
+[Portfolio](https://emirhannavdar.lovable.app/) � [LinkedIn](https://www.linkedin.com/in/emirhan-navdar-38604b251/)
 
-🔭 I'm focused on building practical software with **Python, AI, backend technologies, automation, and industrial communication systems**.
+## Selected work
 
-🌱 I'm currently expanding my knowledge in **AI systems, MCP, backend architecture, automation, and Modbus/TCP**.
+### [Solar Plant Simulation](https://github.com/emirhannavdar/ges_battery)
 
-🏭 I'm working on **PLC simulation and industrial communication** projects using Python and Modbus/TCP.
+Models hourly solar production, transformer losses, and grid export limits using weather data. Includes a Next.js dashboard and EP�A� market data ingestion.
 
-🤖 I enjoy building applications that combine **LLMs, APIs, automation workflows, and real-world software systems**.
+`FastAPI` � `PostgreSQL` � `Redis` � `Celery`
 
-💬 Ask me about **Python, AI integrations, backend development, MCP, automation, or Modbus/TCP**.
+### [Modbus PLC Simulator](https://github.com/emirhannavdar/modbus-plc-simulator)
 
-## Featured Work
+Simulates PLC processes and device communication over Modbus/TCP.
 
-🔌 **Modbus PLC Simulator** — Python-based PLC and Modbus/TCP process simulation.
+`Python` � `Modbus/TCP`
 
-🧠 **MCP Servers** — AI-integrated servers with JSON-RPC, authentication, and tool-based operations.
+### [MCP Server](https://github.com/emirhannavdar/MCP-Server-with-OpenAI-infrastructure)
 
-🌐 **Smart Gateway** — Unified API gateway integrating external services and AI capabilities.
+Exposes tools to AI clients through the Model Context Protocol.
 
-⚙️ **Automation** — AI-powered workflows using n8n, OpenAI, LangChain, and Google Sheets.
+`MCP` � `JSON-RPC` � `OpenAI`
 
-## Learn More
-
-For more information about my projects, experience, and current work, visit my **[personal website](https://emirhannavdar.lovable.app/)**.
