@@ -1,56 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="920" height="350" role="img" aria-labelledby="title description">
-  <title id="title">Emirhan Navdar | Backend Developer</title>
-  <desc id="description">A graphite banner with an animated ice-blue signal crossing an abstract array.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="352" viewBox="0 0 960 352" role="img" aria-labelledby="title desc">
+  <title id="title">Emirhan Navdar | Computer Engineer</title>
+  <desc id="desc">Three ice-blue signals travel on intersecting orbital paths around a luminous core.</desc>
   <defs>
-    <linearGradient id="background" x2="100%" y2="100%">
-      <stop offset="0" stop-color="#151e29"/>
-      <stop offset=".58" stop-color="#0c1118"/>
-      <stop offset="1" stop-color="#07090d"/>
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop stop-color="#161b24"/>
+      <stop offset=".52" stop-color="#0c1119"/>
+      <stop offset="1" stop-color="#090b10"/>
     </linearGradient>
-    <radialGradient id="light">
-      <stop stop-color="#91d9ff" stop-opacity=".23"/>
-      <stop offset="1" stop-color="#91d9ff" stop-opacity="0"/>
+    <radialGradient id="atmosphere">
+      <stop stop-color="#4ba6ec" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#4ba6ec" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="array" width="35" height="23" patternUnits="userSpaceOnUse" patternTransform="matrix(1 .27 -1 .27 0 0)">
-      <rect x="2" y="2" width="31" height="19" rx="1" fill="#12202d" stroke="#76bddf" stroke-opacity=".32"/>
+    <radialGradient id="core">
+      <stop stop-color="#f5fcff"/>
+      <stop offset=".18" stop-color="#b4e5ff"/>
+      <stop offset=".42" stop-color="#64b9fd" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#64b9fd" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#bcdfff" opacity=".24"/>
     </pattern>
-    <linearGradient id="fade">
-      <stop stop-color="#000"/><stop offset=".42" stop-color="#000"/><stop offset=".76" stop-color="#fff"/>
+    <linearGradient id="grid-visibility">
+      <stop offset=".38" stop-color="#000"/>
+      <stop offset=".91" stop-color="#fff"/>
     </linearGradient>
-    <mask id="fade-array"><rect width="920" height="350" fill="url(#fade)"/></mask>
-    <clipPath id="frame"><rect x="1" y="1" width="918" height="348" rx="24"/></clipPath>
-    <linearGradient id="trace">
-      <stop stop-color="#8bd8ff" stop-opacity="0"/><stop offset=".5" stop-color="#8bd8ff"/><stop offset="1" stop-color="#eefaff"/>
-    </linearGradient>
+    <mask id="grid-mask">
+      <rect width="960" height="352" fill="url(#grid-visibility)"/>
+    </mask>
+    <clipPath id="frame"><rect x="1" y="1" width="958" height="350" rx="22"/></clipPath>
   </defs>
   <style>
-    .trace { animation: scan 6s cubic-bezier(.44,.1,.45,1) infinite; }
-    @keyframes scan {
-      0%, 14% { transform: translate(-98px, 45px); opacity: 0; }
-      32%, 67% { opacity: 1; }
-      89%, 100% { transform: translate(330px, -151px); opacity: 0; }
+    .core { transform-origin: 730px 176px; animation: breathe 5s ease-in-out infinite; }
+    .wave { transform-origin: 730px 176px; animation: wave 5s ease-out infinite; }
+    .wave-late { animation-delay: 1.25s; }
+    @keyframes breathe { 50% { transform: scale(1.2); opacity: .75; } }
+    @keyframes wave {
+      0% { transform: scale(.5); opacity: 0; }
+      12% { opacity: .62; }
+      65%, 100% { transform: scale(2.75); opacity: 0; }
     }
-    @media (prefers-reduced-motion: reduce) { .trace { animation: none; } }
+    @media (prefers-reduced-motion: reduce) {
+      .core { animation: none; }
+      .wave, .moving { display: none; }
+    }
   </style>
   <g clip-path="url(#frame)">
-    <rect width="920" height="350" fill="url(#background)"/>
-    <ellipse cx="751" cy="180" rx="214" ry="156" fill="url(#light)"/>
-    <g mask="url(#fade-array)">
-      <path d="M398 284L748 83l220 75-354 180Z" fill="url(#array)"/>
-      <path d="M486 279l350-171m-299 189 350-171m-298 191 350-179" fill="none" stroke="#79c6ef" stroke-opacity=".2"/>
-      <g class="trace">
-        <path d="M517 273l87-40" fill="none" stroke="url(#trace)" stroke-width="2.6"/>
-        <circle cx="604" cy="233" r="8" fill="#a7dfff" fill-opacity=".2"/>
-        <circle cx="604" cy="233" r="3.4" fill="#eefaff"/>
+    <rect width="960" height="352" fill="url(#background)"/>
+    <rect width="960" height="352" fill="url(#grid)" mask="url(#grid-mask)"/>
+    <ellipse cx="730" cy="176" rx="228" ry="171" fill="url(#atmosphere)"/>
+    <g fill="none" stroke="#8dcbf9">
+      <circle cx="730" cy="176" r="142" opacity=".13" stroke-dasharray="2 8"/>
+      <circle cx="730" cy="176" r="112" opacity=".23" stroke-dasharray="25 8 3 8"/>
+      <ellipse cx="730" cy="176" rx="160" ry="43" transform="rotate(-27 730 176)" opacity=".67"/>
+      <ellipse cx="730" cy="176" rx="140" ry="57" transform="rotate(31 730 176)" opacity=".52"/>
+      <ellipse cx="730" cy="176" rx="133" ry="46" transform="rotate(83 730 176)" opacity=".44"/>
+      <circle class="wave" cx="730" cy="176" r="36" opacity="0"/>
+      <circle class="wave wave-late" cx="730" cy="176" r="36" opacity="0"/>
+    </g>
+    <path d="M730 21v16m0 278v16M570 176h14m292 0h15" stroke="#acd9ff" opacity=".55"/>
+    <circle class="core" cx="730" cy="176" r="36" fill="url(#core)"/>
+    <g class="moving" fill="#e8f7ff">
+      <g transform="rotate(-27 730 176)">
+        <circle r="5">
+          <animateMotion dur="5.5s" repeatCount="indefinite" path="M890 176a160 43 0 1 1 -320 0a160 43 0 1 1 320 0"/>
+        </circle>
+      </g>
+      <g transform="rotate(31 730 176)" opacity=".85">
+        <circle r="4">
+          <animateMotion dur="7s" repeatCount="indefinite" path="M590 176a140 57 0 1 1 280 0a140 57 0 1 1 -280 0"/>
+        </circle>
+      </g>
+      <g transform="rotate(83 730 176)" opacity=".7">
+        <circle r="3">
+          <animateMotion dur="8.8s" repeatCount="indefinite" path="M863 176a133 46 0 1 1 -266 0a133 46 0 1 1 266 0"/>
+        </circle>
       </g>
     </g>
-    <path d="M47 61h29" stroke="#a4ddff" stroke-width="3" stroke-linecap="round"/>
-    <g font-family="system-ui,Segoe UI,sans-serif">
-      <text x="47" y="111" fill="#a4ddff" font-size="25" font-weight="650" letter-spacing="4">BACKEND DEVELOPER</text>
-      <text x="42" y="192" fill="#f7faff" font-size="75" font-weight="750" letter-spacing="-3">Emirhan</text>
-      <text x="42" y="268" fill="#f7faff" font-size="75" font-weight="750" letter-spacing="-3">Navdar</text>
-      <text x="49" y="315" fill="#adbccd" font-size="23">APIs / Industrial data / Energy simulation</text>
+    <path d="M51 75h38" stroke="#a9dcff" stroke-width="3" stroke-linecap="round"/>
+    <g font-family="system-ui, Segoe UI, sans-serif">
+      <text x="45" y="161" fill="#f6faff" font-size="89" font-weight="750" letter-spacing="-4">Emirhan</text>
+      <text x="45" y="247" fill="#f6faff" font-size="89" font-weight="750" letter-spacing="-4">Navdar</text>
+      <text x="51" y="294" fill="#b4dcfa" font-size="31" font-weight="550">Computer Engineer</text>
     </g>
   </g>
-  <rect x="1" y="1" width="918" height="348" rx="24" fill="none" stroke="#415164"/>
+  <rect x="1" y="1" width="958" height="350" rx="22" fill="none" stroke="#455468"/>
 </svg>
