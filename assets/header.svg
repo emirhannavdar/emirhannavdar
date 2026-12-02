@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="416" viewBox="0 0 960 416" role="img" aria-labelledby="title desc">
   <title id="title">Emirhan Navdar | Computer Engineer</title>
-  <desc id="desc">461 contributions from 2025-12-03 to 2026-12-01. Each tile is one day. Height and color follow GitHub's contribution levels.</desc>
+  <desc id="desc">486 contributions from 2025-11-30 to 2026-12-02. Each tile is one day. Height and color follow GitHub's contribution levels.</desc>
   <defs>
     <linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#17212b"/><stop offset=".63" stop-color="#0c131e"/><stop offset="1" stop-color="#101f23"/></linearGradient>
     <radialGradient id="aura"><stop stop-color="#72eec6" stop-opacity=".17"/><stop offset="1" stop-color="#72eec6" stop-opacity="0"/></radialGradient>
@@ -22,9 +22,30 @@
     <path d="M44 37h36" stroke="#a4f2d3" stroke-width="3"/>
     <text x="42" y="108" fill="#f4f7f8" font-size="62" font-weight="700" letter-spacing="-2.8">Emirhan Navdar</text>
     <text x="46" y="150" fill="#b1d6df" font-size="29">Computer Engineer</text>
-    <text x="914" y="94" fill="#c0f8e1" font-size="48" font-weight="600" text-anchor="end">461</text>
+    <text x="914" y="94" fill="#c0f8e1" font-size="48" font-weight="600" text-anchor="end">486</text>
     <text x="914" y="123" fill="#b2c4cc" font-size="17" text-anchor="end">contributions</text>
-    <g><g transform="translate(72.7 305.0)">
+    <g><g transform="translate(52.0 281.0)">
+      <g class="tile level-0" style="animation-delay:0ms">
+        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
+        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
+        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
+        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      </g>
+    </g><g transform="translate(58.9 289.0)">
+      <g class="tile level-0" style="animation-delay:32ms">
+        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
+        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
+        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
+        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      </g>
+    </g><g transform="translate(65.8 297.0)">
+      <g class="tile level-0" style="animation-delay:64ms">
+        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
+        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
+        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
+        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      </g>
+    </g><g transform="translate(72.7 305.0)">
       <g class="tile level-0" style="animation-delay:96ms">
         <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
         <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
@@ -2572,11 +2593,18 @@
         <path d="M0 -27l14 -.8 6 7 -14 .8Z" fill="#70d3c2"/>
         <path class="glint" d="M0 -27l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
+    </g><g transform="translate(873.5 258.2)">
+      <g class="tile level-4" style="animation-delay:4516ms">
+        <path d="M0 -39l6 7v39l-6 -7Z" fill="#70ae97"/>
+        <path d="M6 -32l14 -.8v39l-14 .8Z" fill="#92ceb3"/>
+        <path d="M0 -39l14 -.8 6 7 -14 .8Z" fill="#c4ffe0"/>
+        <path class="glint" d="M0 -39l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      </g>
     </g></g>
-    <g class="mono" font-size="13" fill="#a9b8c6"><text x="93.0" y="364.0">Dec</text><text x="154.6" y="360.4">Jan</text><text x="231.6" y="355.9">Feb</text><text x="293.2" y="352.3">Mar</text><text x="354.8" y="348.7">Apr</text><text x="416.4" y="345.1">May</text><text x="493.4" y="340.6">Jun</text><text x="555.0" y="337.0">Jul</text><text x="616.6" y="333.4">Aug</text><text x="693.6" y="328.9">Sep</text><text x="755.2" y="325.3">Oct</text><text x="832.2" y="320.8">Nov</text></g>
+    <g class="mono" font-size="13" fill="#a9b8c6"><text x="93.0" y="364.0">Nov</text><text x="154.6" y="360.4">Jan</text><text x="231.6" y="355.9">Feb</text><text x="293.2" y="352.3">Mar</text><text x="354.8" y="348.7">Apr</text><text x="416.4" y="345.1">May</text><text x="493.4" y="340.6">Jun</text><text x="555.0" y="337.0">Jul</text><text x="616.6" y="333.4">Aug</text><text x="693.6" y="328.9">Sep</text><text x="755.2" y="325.3">Oct</text><text x="832.2" y="320.8">Nov</text></g>
     <path d="M45 373h870" stroke="#34424c"/>
     <g class="mono" font-size="14" fill="#b1bfc9">
-      <text x="46" y="395">2025-12-03 / 2026-12-01</text>
+      <text x="46" y="395">2025-11-30 / 2026-12-02</text>
       <text x="768" y="395" text-anchor="end">Less</text><rect x="778" y="385" width="11" height="8" rx="2" fill="#24303e"/><rect x="793" y="385" width="11" height="8" rx="2" fill="#326f87"/><rect x="808" y="385" width="11" height="8" rx="2" fill="#429aa6"/><rect x="823" y="385" width="11" height="8" rx="2" fill="#70d3c2"/><rect x="838" y="385" width="11" height="8" rx="2" fill="#c4ffe0"/><text x="861" y="395">More</text>
     </g>
   </g>
