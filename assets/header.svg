@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="416" viewBox="0 0 960 416" role="img" aria-labelledby="title desc">
   <title id="title">Emirhan Navdar | Computer Engineer</title>
-  <desc id="desc">535 contributions from 2025-11-30 to 2026-12-05. Each tile is one day. Height and color follow GitHub's contribution levels.</desc>
+  <desc id="desc">535 contributions from 2025-12-07 to 2026-12-06. Each tile is one day. Height and color follow GitHub's contribution levels.</desc>
   <defs>
     <linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#17212b"/><stop offset=".63" stop-color="#0c131e"/><stop offset="1" stop-color="#101f23"/></linearGradient>
     <radialGradient id="aura"><stop stop-color="#72eec6" stop-opacity=".17"/><stop offset="1" stop-color="#72eec6" stop-opacity="0"/></radialGradient>
@@ -571,11 +571,11 @@
         <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(228.3 279.1)">
-      <g class="tile level-0" style="animation-delay:967ms">
-        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
-        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
-        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
-        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-1" style="animation-delay:967ms">
+        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
+        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
+        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
+        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(235.2 287.1)">
       <g class="tile level-0" style="animation-delay:999ms">
@@ -620,11 +620,11 @@
         <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(243.7 278.2)">
-      <g class="tile level-1" style="animation-delay:1052ms">
-        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
-        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
-        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
-        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-0" style="animation-delay:1052ms">
+        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
+        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
+        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
+        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(250.6 286.2)">
       <g class="tile level-0" style="animation-delay:1084ms">
@@ -1159,11 +1159,11 @@
         <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(413.1 268.3)">
-      <g class="tile level-0" style="animation-delay:1987ms">
-        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
-        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
-        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
-        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-1" style="animation-delay:1987ms">
+        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
+        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
+        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
+        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(420.0 276.3)">
       <g class="tile level-0" style="animation-delay:2019ms">
@@ -1208,11 +1208,11 @@
         <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(428.5 267.4)">
-      <g class="tile level-1" style="animation-delay:2072ms">
-        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
-        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
-        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
-        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-0" style="animation-delay:2072ms">
+        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
+        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
+        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
+        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(435.4 275.4)">
       <g class="tile level-0" style="animation-delay:2104ms">
@@ -1894,11 +1894,11 @@
         <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(644.1 254.8)">
-      <g class="tile level-0" style="animation-delay:3262ms">
-        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
-        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
-        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
-        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-1" style="animation-delay:3262ms">
+        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
+        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
+        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
+        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(651.0 262.8)">
       <g class="tile level-0" style="animation-delay:3294ms">
@@ -1943,11 +1943,11 @@
         <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(659.5 253.9)">
-      <g class="tile level-1" style="animation-delay:3347ms">
-        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
-        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
-        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
-        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-0" style="animation-delay:3347ms">
+        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
+        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
+        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
+        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(666.4 261.9)">
       <g class="tile level-0" style="animation-delay:3379ms">
@@ -1992,11 +1992,11 @@
         <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(674.9 253.0)">
-      <g class="tile level-0" style="animation-delay:3432ms">
-        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
-        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
-        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
-        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-1" style="animation-delay:3432ms">
+        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
+        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
+        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
+        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(681.8 261.0)">
       <g class="tile level-0" style="animation-delay:3464ms">
@@ -2006,25 +2006,25 @@
         <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(688.7 269.0)">
-      <g class="tile level-0" style="animation-delay:3496ms">
-        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
-        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
-        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
-        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-3" style="animation-delay:3496ms">
+        <path d="M0 -27l6 7v27l-6 -7Z" fill="#34867c"/>
+        <path d="M6 -20l14 -.8v27l-14 .8Z" fill="#4ea999"/>
+        <path d="M0 -27l14 -.8 6 7 -14 .8Z" fill="#70d3c2"/>
+        <path class="glint" d="M0 -27l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(695.6 277.0)">
-      <g class="tile level-0" style="animation-delay:3528ms">
-        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
-        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
-        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
-        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-1" style="animation-delay:3528ms">
+        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
+        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
+        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
+        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(702.5 285.0)">
-      <g class="tile level-0" style="animation-delay:3560ms">
-        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
-        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
-        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
-        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-1" style="animation-delay:3560ms">
+        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
+        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
+        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
+        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(709.4 293.0)">
       <g class="tile level-0" style="animation-delay:3592ms">
@@ -2034,11 +2034,11 @@
         <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(683.4 244.1)">
-      <g class="tile level-0" style="animation-delay:3485ms">
-        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
-        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
-        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
-        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-1" style="animation-delay:3485ms">
+        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
+        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
+        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
+        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(690.3 252.1)">
       <g class="tile level-1" style="animation-delay:3517ms">
@@ -2048,25 +2048,25 @@
         <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(697.2 260.1)">
-      <g class="tile level-0" style="animation-delay:3549ms">
-        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
-        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
-        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
-        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
-      </g>
-    </g><g transform="translate(704.1 268.1)">
-      <g class="tile level-3" style="animation-delay:3581ms">
-        <path d="M0 -27l6 7v27l-6 -7Z" fill="#34867c"/>
-        <path d="M6 -20l14 -.8v27l-14 .8Z" fill="#4ea999"/>
-        <path d="M0 -27l14 -.8 6 7 -14 .8Z" fill="#70d3c2"/>
-        <path class="glint" d="M0 -27l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
-      </g>
-    </g><g transform="translate(711.0 276.1)">
-      <g class="tile level-1" style="animation-delay:3613ms">
+      <g class="tile level-1" style="animation-delay:3549ms">
         <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
         <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
         <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
         <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      </g>
+    </g><g transform="translate(704.1 268.1)">
+      <g class="tile level-1" style="animation-delay:3581ms">
+        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
+        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
+        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
+        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      </g>
+    </g><g transform="translate(711.0 276.1)">
+      <g class="tile level-0" style="animation-delay:3613ms">
+        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
+        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
+        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
+        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(717.9 284.1)">
       <g class="tile level-1" style="animation-delay:3645ms">
@@ -2083,11 +2083,11 @@
         <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(698.8 243.2)">
-      <g class="tile level-1" style="animation-delay:3570ms">
-        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
-        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
-        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
-        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-0" style="animation-delay:3570ms">
+        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
+        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
+        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
+        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(705.7 251.2)">
       <g class="tile level-1" style="animation-delay:3602ms">
@@ -2118,11 +2118,11 @@
         <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(733.3 283.2)">
-      <g class="tile level-1" style="animation-delay:3730ms">
-        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
-        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
-        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
-        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-0" style="animation-delay:3730ms">
+        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
+        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
+        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
+        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(740.2 291.2)">
       <g class="tile level-0" style="animation-delay:3762ms">
@@ -2153,25 +2153,25 @@
         <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(734.9 266.3)">
-      <g class="tile level-1" style="animation-delay:3751ms">
+      <g class="tile level-0" style="animation-delay:3751ms">
+        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
+        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
+        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
+        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      </g>
+    </g><g transform="translate(741.8 274.3)">
+      <g class="tile level-1" style="animation-delay:3783ms">
         <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
         <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
         <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
         <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
-    </g><g transform="translate(741.8 274.3)">
-      <g class="tile level-0" style="animation-delay:3783ms">
-        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
-        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
-        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
-        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
-      </g>
     </g><g transform="translate(748.7 282.3)">
-      <g class="tile level-0" style="animation-delay:3815ms">
-        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
-        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
-        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
-        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-4" style="animation-delay:3815ms">
+        <path d="M0 -39l6 7v39l-6 -7Z" fill="#70ae97"/>
+        <path d="M6 -32l14 -.8v39l-14 .8Z" fill="#92ceb3"/>
+        <path d="M0 -39l14 -.8 6 7 -14 .8Z" fill="#c4ffe0"/>
+        <path class="glint" d="M0 -39l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(755.6 290.3)">
       <g class="tile level-0" style="animation-delay:3847ms">
@@ -2188,11 +2188,11 @@
         <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(736.5 249.4)">
-      <g class="tile level-1" style="animation-delay:3772ms">
-        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
-        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
-        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
-        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-0" style="animation-delay:3772ms">
+        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
+        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
+        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
+        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(743.4 257.4)">
       <g class="tile level-1" style="animation-delay:3804ms">
@@ -2202,25 +2202,25 @@
         <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(750.3 265.4)">
-      <g class="tile level-0" style="animation-delay:3836ms">
+      <g class="tile level-4" style="animation-delay:3836ms">
+        <path d="M0 -39l6 7v39l-6 -7Z" fill="#70ae97"/>
+        <path d="M6 -32l14 -.8v39l-14 .8Z" fill="#92ceb3"/>
+        <path d="M0 -39l14 -.8 6 7 -14 .8Z" fill="#c4ffe0"/>
+        <path class="glint" d="M0 -39l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      </g>
+    </g><g transform="translate(757.2 273.4)">
+      <g class="tile level-0" style="animation-delay:3868ms">
         <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
         <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
         <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
         <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
-    </g><g transform="translate(757.2 273.4)">
-      <g class="tile level-1" style="animation-delay:3868ms">
-        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
-        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
-        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
-        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
-      </g>
     </g><g transform="translate(764.1 281.4)">
-      <g class="tile level-4" style="animation-delay:3900ms">
-        <path d="M0 -39l6 7v39l-6 -7Z" fill="#70ae97"/>
-        <path d="M6 -32l14 -.8v39l-14 .8Z" fill="#92ceb3"/>
-        <path d="M0 -39l14 -.8 6 7 -14 .8Z" fill="#c4ffe0"/>
-        <path class="glint" d="M0 -39l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-0" style="animation-delay:3900ms">
+        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
+        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
+        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
+        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(771.0 289.4)">
       <g class="tile level-0" style="animation-delay:3932ms">
@@ -2237,11 +2237,11 @@
         <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(751.9 248.5)">
-      <g class="tile level-0" style="animation-delay:3857ms">
-        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
-        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
-        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
-        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-1" style="animation-delay:3857ms">
+        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
+        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
+        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
+        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(758.8 256.5)">
       <g class="tile level-1" style="animation-delay:3889ms">
@@ -2251,53 +2251,53 @@
         <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(765.7 264.5)">
-      <g class="tile level-4" style="animation-delay:3921ms">
-        <path d="M0 -39l6 7v39l-6 -7Z" fill="#70ae97"/>
-        <path d="M6 -32l14 -.8v39l-14 .8Z" fill="#92ceb3"/>
-        <path d="M0 -39l14 -.8 6 7 -14 .8Z" fill="#c4ffe0"/>
-        <path class="glint" d="M0 -39l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-2" style="animation-delay:3921ms">
+        <path d="M0 -17l6 7v17l-6 -7Z" fill="#21565d"/>
+        <path d="M6 -10l14 -.8v17l-14 .8Z" fill="#30747c"/>
+        <path d="M0 -17l14 -.8 6 7 -14 .8Z" fill="#429aa6"/>
+        <path class="glint" d="M0 -17l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(772.6 272.5)">
-      <g class="tile level-0" style="animation-delay:3953ms">
-        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
-        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
-        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
-        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-1" style="animation-delay:3953ms">
+        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
+        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
+        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
+        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(779.5 280.5)">
-      <g class="tile level-0" style="animation-delay:3985ms">
-        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
-        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
-        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
-        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-3" style="animation-delay:3985ms">
+        <path d="M0 -27l6 7v27l-6 -7Z" fill="#34867c"/>
+        <path d="M6 -20l14 -.8v27l-14 .8Z" fill="#4ea999"/>
+        <path d="M0 -27l14 -.8 6 7 -14 .8Z" fill="#70d3c2"/>
+        <path class="glint" d="M0 -27l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(786.4 288.5)">
-      <g class="tile level-0" style="animation-delay:4017ms">
-        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
-        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
-        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
-        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-1" style="animation-delay:4017ms">
+        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
+        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
+        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
+        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(760.4 239.6)">
-      <g class="tile level-0" style="animation-delay:3910ms">
+      <g class="tile level-1" style="animation-delay:3910ms">
+        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
+        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
+        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
+        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      </g>
+    </g><g transform="translate(767.3 247.6)">
+      <g class="tile level-2" style="animation-delay:3942ms">
+        <path d="M0 -17l6 7v17l-6 -7Z" fill="#21565d"/>
+        <path d="M6 -10l14 -.8v17l-14 .8Z" fill="#30747c"/>
+        <path d="M0 -17l14 -.8 6 7 -14 .8Z" fill="#429aa6"/>
+        <path class="glint" d="M0 -17l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      </g>
+    </g><g transform="translate(774.2 255.6)">
+      <g class="tile level-0" style="animation-delay:3974ms">
         <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
         <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
         <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
         <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
-      </g>
-    </g><g transform="translate(767.3 247.6)">
-      <g class="tile level-1" style="animation-delay:3942ms">
-        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
-        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
-        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
-        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
-      </g>
-    </g><g transform="translate(774.2 255.6)">
-      <g class="tile level-1" style="animation-delay:3974ms">
-        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
-        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
-        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
-        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(781.1 263.6)">
       <g class="tile level-2" style="animation-delay:4006ms">
@@ -2307,11 +2307,11 @@
         <path class="glint" d="M0 -17l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(788.0 271.6)">
-      <g class="tile level-1" style="animation-delay:4038ms">
-        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
-        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
-        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
-        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-0" style="animation-delay:4038ms">
+        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
+        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
+        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
+        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(794.9 279.6)">
       <g class="tile level-3" style="animation-delay:4070ms">
@@ -2321,18 +2321,18 @@
         <path class="glint" d="M0 -27l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(801.8 287.6)">
-      <g class="tile level-1" style="animation-delay:4102ms">
-        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
-        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
-        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
-        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-0" style="animation-delay:4102ms">
+        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
+        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
+        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
+        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(775.8 238.7)">
-      <g class="tile level-1" style="animation-delay:3995ms">
-        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
-        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
-        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
-        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-0" style="animation-delay:3995ms">
+        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
+        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
+        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
+        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(782.7 246.7)">
       <g class="tile level-2" style="animation-delay:4027ms">
@@ -2342,11 +2342,11 @@
         <path class="glint" d="M0 -17l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(789.6 254.7)">
-      <g class="tile level-0" style="animation-delay:4059ms">
-        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
-        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
-        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
-        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-2" style="animation-delay:4059ms">
+        <path d="M0 -17l6 7v17l-6 -7Z" fill="#21565d"/>
+        <path d="M6 -10l14 -.8v17l-14 .8Z" fill="#30747c"/>
+        <path d="M0 -17l14 -.8 6 7 -14 .8Z" fill="#429aa6"/>
+        <path class="glint" d="M0 -17l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(796.5 262.7)">
       <g class="tile level-2" style="animation-delay:4091ms">
@@ -2356,18 +2356,18 @@
         <path class="glint" d="M0 -17l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(803.4 270.7)">
-      <g class="tile level-0" style="animation-delay:4123ms">
-        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
-        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
-        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
-        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-1" style="animation-delay:4123ms">
+        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
+        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
+        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
+        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(810.3 278.7)">
-      <g class="tile level-3" style="animation-delay:4155ms">
-        <path d="M0 -27l6 7v27l-6 -7Z" fill="#34867c"/>
-        <path d="M6 -20l14 -.8v27l-14 .8Z" fill="#4ea999"/>
-        <path d="M0 -27l14 -.8 6 7 -14 .8Z" fill="#70d3c2"/>
-        <path class="glint" d="M0 -27l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-2" style="animation-delay:4155ms">
+        <path d="M0 -17l6 7v17l-6 -7Z" fill="#21565d"/>
+        <path d="M6 -10l14 -.8v17l-14 .8Z" fill="#30747c"/>
+        <path d="M0 -17l14 -.8 6 7 -14 .8Z" fill="#429aa6"/>
+        <path class="glint" d="M0 -17l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(817.2 286.7)">
       <g class="tile level-0" style="animation-delay:4187ms">
@@ -2391,11 +2391,11 @@
         <path class="glint" d="M0 -17l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(805.0 253.8)">
-      <g class="tile level-2" style="animation-delay:4144ms">
-        <path d="M0 -17l6 7v17l-6 -7Z" fill="#21565d"/>
-        <path d="M6 -10l14 -.8v17l-14 .8Z" fill="#30747c"/>
-        <path d="M0 -17l14 -.8 6 7 -14 .8Z" fill="#429aa6"/>
-        <path class="glint" d="M0 -17l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-1" style="animation-delay:4144ms">
+        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
+        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
+        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
+        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(811.9 261.8)">
       <g class="tile level-2" style="animation-delay:4176ms">
@@ -2405,11 +2405,11 @@
         <path class="glint" d="M0 -17l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(818.8 269.8)">
-      <g class="tile level-1" style="animation-delay:4208ms">
-        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
-        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
-        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
-        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-3" style="animation-delay:4208ms">
+        <path d="M0 -27l6 7v27l-6 -7Z" fill="#34867c"/>
+        <path d="M6 -20l14 -.8v27l-14 .8Z" fill="#4ea999"/>
+        <path d="M0 -27l14 -.8 6 7 -14 .8Z" fill="#70d3c2"/>
+        <path class="glint" d="M0 -27l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(825.7 277.8)">
       <g class="tile level-2" style="animation-delay:4240ms">
@@ -2433,11 +2433,11 @@
         <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(813.5 244.9)">
-      <g class="tile level-2" style="animation-delay:4197ms">
-        <path d="M0 -17l6 7v17l-6 -7Z" fill="#21565d"/>
-        <path d="M6 -10l14 -.8v17l-14 .8Z" fill="#30747c"/>
-        <path d="M0 -17l14 -.8 6 7 -14 .8Z" fill="#429aa6"/>
-        <path class="glint" d="M0 -17l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-1" style="animation-delay:4197ms">
+        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
+        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
+        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
+        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(820.4 252.9)">
       <g class="tile level-1" style="animation-delay:4229ms">
@@ -2454,18 +2454,18 @@
         <path class="glint" d="M0 -17l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(834.2 268.9)">
-      <g class="tile level-3" style="animation-delay:4293ms">
-        <path d="M0 -27l6 7v27l-6 -7Z" fill="#34867c"/>
-        <path d="M6 -20l14 -.8v27l-14 .8Z" fill="#4ea999"/>
-        <path d="M0 -27l14 -.8 6 7 -14 .8Z" fill="#70d3c2"/>
-        <path class="glint" d="M0 -27l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
-      </g>
-    </g><g transform="translate(841.1 276.9)">
-      <g class="tile level-2" style="animation-delay:4325ms">
+      <g class="tile level-2" style="animation-delay:4293ms">
         <path d="M0 -17l6 7v17l-6 -7Z" fill="#21565d"/>
         <path d="M6 -10l14 -.8v17l-14 .8Z" fill="#30747c"/>
         <path d="M0 -17l14 -.8 6 7 -14 .8Z" fill="#429aa6"/>
         <path class="glint" d="M0 -17l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      </g>
+    </g><g transform="translate(841.1 276.9)">
+      <g class="tile level-1" style="animation-delay:4325ms">
+        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
+        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
+        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
+        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(848.0 284.9)">
       <g class="tile level-0" style="animation-delay:4357ms">
@@ -2482,32 +2482,32 @@
         <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(828.9 244.0)">
-      <g class="tile level-1" style="animation-delay:4282ms">
-        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
-        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
-        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
-        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-2" style="animation-delay:4282ms">
+        <path d="M0 -17l6 7v17l-6 -7Z" fill="#21565d"/>
+        <path d="M6 -10l14 -.8v17l-14 .8Z" fill="#30747c"/>
+        <path d="M0 -17l14 -.8 6 7 -14 .8Z" fill="#429aa6"/>
+        <path class="glint" d="M0 -17l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(835.8 252.0)">
-      <g class="tile level-1" style="animation-delay:4314ms">
+      <g class="tile level-2" style="animation-delay:4314ms">
+        <path d="M0 -17l6 7v17l-6 -7Z" fill="#21565d"/>
+        <path d="M6 -10l14 -.8v17l-14 .8Z" fill="#30747c"/>
+        <path d="M0 -17l14 -.8 6 7 -14 .8Z" fill="#429aa6"/>
+        <path class="glint" d="M0 -17l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      </g>
+    </g><g transform="translate(842.7 260.0)">
+      <g class="tile level-1" style="animation-delay:4346ms">
         <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
         <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
         <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
         <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
-    </g><g transform="translate(842.7 260.0)">
-      <g class="tile level-2" style="animation-delay:4346ms">
-        <path d="M0 -17l6 7v17l-6 -7Z" fill="#21565d"/>
-        <path d="M6 -10l14 -.8v17l-14 .8Z" fill="#30747c"/>
-        <path d="M0 -17l14 -.8 6 7 -14 .8Z" fill="#429aa6"/>
-        <path class="glint" d="M0 -17l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
-      </g>
     </g><g transform="translate(849.6 268.0)">
-      <g class="tile level-2" style="animation-delay:4378ms">
-        <path d="M0 -17l6 7v17l-6 -7Z" fill="#21565d"/>
-        <path d="M6 -10l14 -.8v17l-14 .8Z" fill="#30747c"/>
-        <path d="M0 -17l14 -.8 6 7 -14 .8Z" fill="#429aa6"/>
-        <path class="glint" d="M0 -17l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-1" style="animation-delay:4378ms">
+        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
+        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
+        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
+        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(856.5 276.0)">
       <g class="tile level-1" style="animation-delay:4410ms">
@@ -2545,25 +2545,25 @@
         <path class="glint" d="M0 -17l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(858.1 259.1)">
-      <g class="tile level-1" style="animation-delay:4431ms">
-        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
-        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
-        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
-        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-4" style="animation-delay:4431ms">
+        <path d="M0 -39l6 7v39l-6 -7Z" fill="#70ae97"/>
+        <path d="M6 -32l14 -.8v39l-14 .8Z" fill="#92ceb3"/>
+        <path d="M0 -39l14 -.8 6 7 -14 .8Z" fill="#c4ffe0"/>
+        <path class="glint" d="M0 -39l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(865.0 267.1)">
-      <g class="tile level-1" style="animation-delay:4463ms">
-        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
-        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
-        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
-        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-3" style="animation-delay:4463ms">
+        <path d="M0 -27l6 7v27l-6 -7Z" fill="#34867c"/>
+        <path d="M6 -20l14 -.8v27l-14 .8Z" fill="#4ea999"/>
+        <path d="M0 -27l14 -.8 6 7 -14 .8Z" fill="#70d3c2"/>
+        <path class="glint" d="M0 -27l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(871.9 275.1)">
-      <g class="tile level-1" style="animation-delay:4495ms">
-        <path d="M0 -9l6 7v9l-6 -7Z" fill="#1b394a"/>
-        <path d="M6 -2l14 -.8v9l-14 .8Z" fill="#265167"/>
-        <path d="M0 -9l14 -.8 6 7 -14 .8Z" fill="#326f87"/>
-        <path class="glint" d="M0 -9l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
+      <g class="tile level-4" style="animation-delay:4495ms">
+        <path d="M0 -39l6 7v39l-6 -7Z" fill="#70ae97"/>
+        <path d="M6 -32l14 -.8v39l-14 .8Z" fill="#92ceb3"/>
+        <path d="M0 -39l14 -.8 6 7 -14 .8Z" fill="#c4ffe0"/>
+        <path class="glint" d="M0 -39l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
     </g><g transform="translate(878.8 283.1)">
       <g class="tile level-0" style="animation-delay:4527ms">
@@ -2579,53 +2579,11 @@
         <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
         <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
       </g>
-    </g><g transform="translate(859.7 242.2)">
-      <g class="tile level-2" style="animation-delay:4452ms">
-        <path d="M0 -17l6 7v17l-6 -7Z" fill="#21565d"/>
-        <path d="M6 -10l14 -.8v17l-14 .8Z" fill="#30747c"/>
-        <path d="M0 -17l14 -.8 6 7 -14 .8Z" fill="#429aa6"/>
-        <path class="glint" d="M0 -17l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
-      </g>
-    </g><g transform="translate(866.6 250.2)">
-      <g class="tile level-2" style="animation-delay:4484ms">
-        <path d="M0 -17l6 7v17l-6 -7Z" fill="#21565d"/>
-        <path d="M6 -10l14 -.8v17l-14 .8Z" fill="#30747c"/>
-        <path d="M0 -17l14 -.8 6 7 -14 .8Z" fill="#429aa6"/>
-        <path class="glint" d="M0 -17l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
-      </g>
-    </g><g transform="translate(873.5 258.2)">
-      <g class="tile level-4" style="animation-delay:4516ms">
-        <path d="M0 -39l6 7v39l-6 -7Z" fill="#70ae97"/>
-        <path d="M6 -32l14 -.8v39l-14 .8Z" fill="#92ceb3"/>
-        <path d="M0 -39l14 -.8 6 7 -14 .8Z" fill="#c4ffe0"/>
-        <path class="glint" d="M0 -39l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
-      </g>
-    </g><g transform="translate(880.4 266.2)">
-      <g class="tile level-3" style="animation-delay:4548ms">
-        <path d="M0 -27l6 7v27l-6 -7Z" fill="#34867c"/>
-        <path d="M6 -20l14 -.8v27l-14 .8Z" fill="#4ea999"/>
-        <path d="M0 -27l14 -.8 6 7 -14 .8Z" fill="#70d3c2"/>
-        <path class="glint" d="M0 -27l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
-      </g>
-    </g><g transform="translate(887.3 274.2)">
-      <g class="tile level-4" style="animation-delay:4580ms">
-        <path d="M0 -39l6 7v39l-6 -7Z" fill="#70ae97"/>
-        <path d="M6 -32l14 -.8v39l-14 .8Z" fill="#92ceb3"/>
-        <path d="M0 -39l14 -.8 6 7 -14 .8Z" fill="#c4ffe0"/>
-        <path class="glint" d="M0 -39l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
-      </g>
-    </g><g transform="translate(894.2 282.2)">
-      <g class="tile level-0" style="animation-delay:4612ms">
-        <path d="M0 -2l6 7v2l-6 -7Z" fill="#111a25"/>
-        <path d="M6 5l14 -.8v2l-14 .8Z" fill="#192331"/>
-        <path d="M0 -2l14 -.8 6 7 -14 .8Z" fill="#24303e"/>
-        <path class="glint" d="M0 -2l14 -.8 6 7" fill="none" stroke="#d9fff1" stroke-width=".8" opacity="0"/>
-      </g>
     </g></g>
-    <g class="mono" font-size="13" fill="#a9b8c6"><text x="93.0" y="364.0">Nov</text><text x="154.6" y="360.4">Jan</text><text x="231.6" y="355.9">Feb</text><text x="293.2" y="352.3">Mar</text><text x="354.8" y="348.7">Apr</text><text x="416.4" y="345.1">May</text><text x="493.4" y="340.6">Jun</text><text x="555.0" y="337.0">Jul</text><text x="616.6" y="333.4">Aug</text><text x="693.6" y="328.9">Sep</text><text x="755.2" y="325.3">Oct</text><text x="832.2" y="320.8">Nov</text></g>
+    <g class="mono" font-size="13" fill="#a9b8c6"><text x="93.0" y="364.0">Dec</text><text x="139.2" y="361.3">Jan</text><text x="216.2" y="356.8">Feb</text><text x="277.8" y="353.2">Mar</text><text x="339.4" y="349.6">Apr</text><text x="401.0" y="346.0">May</text><text x="478.0" y="341.5">Jun</text><text x="539.6" y="337.9">Jul</text><text x="601.2" y="334.3">Aug</text><text x="678.2" y="329.8">Sep</text><text x="739.8" y="326.2">Oct</text><text x="816.8" y="321.7">Nov</text></g>
     <path d="M45 373h870" stroke="#34424c"/>
     <g class="mono" font-size="14" fill="#b1bfc9">
-      <text x="46" y="395">2025-11-30 / 2026-12-05</text>
+      <text x="46" y="395">2025-12-07 / 2026-12-06</text>
       <text x="768" y="395" text-anchor="end">Less</text><rect x="778" y="385" width="11" height="8" rx="2" fill="#24303e"/><rect x="793" y="385" width="11" height="8" rx="2" fill="#326f87"/><rect x="808" y="385" width="11" height="8" rx="2" fill="#429aa6"/><rect x="823" y="385" width="11" height="8" rx="2" fill="#70d3c2"/><rect x="838" y="385" width="11" height="8" rx="2" fill="#c4ffe0"/><text x="861" y="395">More</text>
     </g>
   </g>
