@@ -4,4 +4,4 @@ I'm a computer engineer. I like following a signal from the device that produces
 
 I work primarily in Python. I enjoy designing APIs, making databases reflect the systems they describe, and writing tests for the cases that only show up when the pieces come together.
 
-[Portfolio](https://emirhannavdar.lovable.app/) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/emirhan-navdar-38604b251/)
+[Portfolio](https://emirhannavdar.com/) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/emirhan-navdar-38604b251/)
